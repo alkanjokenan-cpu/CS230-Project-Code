@@ -15,7 +15,7 @@ bout ends).
 
 A folder with one `<recording>_hr.npz` file per recording, written by our heart-rate
 extraction pipeline (SLEAP keypoints → heart signal → heartbeats; swim-bladder speed →
-bouts). That pipeline and the recordings are not included here. Each file holds:
+bouts). That pipeline and the recordings are NOT included here. Each file holds:
 
 | Key | Contents |
 |---|---|
@@ -41,8 +41,8 @@ saves the numbers to `results.csv`.
 
 ## Reproducibility
 
-Every random choice is seeded: the test recordings, the folds, the baseline
+All of the random choices are seeded: the test recordings, the folds, the baseline
 subsampling, and the networks' initialization, batch order and early-stopping
 recordings (seeds 0, 1 and 2 for the MLP, CNN and LSTM). Given the same exports, the
-scripts rebuild the report's windows, split and folds exactly. Network accuracies can
+scripts rebuild the report's windows, split and folds exactly as the original run. Note that network accuracies can
 shift slightly with other PyTorch or scikit-learn versions or CPUs.
